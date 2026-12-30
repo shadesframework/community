@@ -26,7 +26,7 @@ question or bug is already there.
 The source code is not hosted in this repository. For source access and the licence, see the
 [licence page](https://docs.shadesframework.com/roots/latest/licence/).
 
-Code contributions are not open yet, so pull requests are turned off.
+Code contributions are not open yet, so pull requests are not accepted.
 
 ## Keep it safe
 
