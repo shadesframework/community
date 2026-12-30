@@ -1,0 +1,94 @@
+name: Bug report
+description: Report a bug, including an error in the documentation.
+labels: [bug, triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are for bugs only, including documentation errors. For a question, use the
+        Q&A discussions. For a feature idea, use the Ideas discussions.
+
+        Report security problems through the [contact form](https://www.shadesframework.com/contactus),
+        never here.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options:
+        - Roots server
+        - roots-console
+        - Documentation
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: 0.9.0-preview.1
+    validations:
+      required: true
+  - type: dropdown
+    id: how-you-run-it
+    attributes:
+      label: How you run it
+      options:
+        - demo bundle
+        - quickstart
+        - own compose
+        - other
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: Windows 11, Ubuntu 24.04, macOS 15
+    validations:
+      required: true
+  - type: input
+    id: cpu-architecture
+    attributes:
+      label: CPU architecture
+      placeholder: amd64, arm64
+    validations:
+      required: true
+  - type: input
+    id: docker-version
+    attributes:
+      label: Docker version
+      description: The output of `docker --version`.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Redact data, credentials and customer names before you paste.
+      render: shell
+    validations:
+      required: false
+  - type: checkboxes
+    id: redacted
+    attributes:
+      label: Redaction
+      options:
+        - label: I have removed data, credentials and customer names.
+          required: true

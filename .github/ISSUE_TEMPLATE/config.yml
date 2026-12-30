@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question
+    url: https://github.com/shadesframework/community/discussions/categories/q-a
+    about: Ask how something works in the Q&A discussions.
+  - name: Feature idea
+    url: https://github.com/shadesframework/community/discussions/categories/ideas
+    about: Suggest a feature or a change in the Ideas discussions. Issues are for bugs only.
+  - name: Security report
+    url: https://www.shadesframework.com/contactus
+    about: Report security problems through the contact form. Never post them in an issue or a discussion.
+  - name: Documentation
+    url: https://docs.shadesframework.com/
+    about: Read the documentation. If it contains an error, report it with the bug form.
